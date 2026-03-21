@@ -1,2 +1,3 @@
-# simple-travel-planner-707j
-Automated issue comment bot repository
+# Simple Travel Planner 707J
+
+Automated issue comment bot repository.
